@@ -27,8 +27,6 @@ latest_posts:
   limit: 3
 ---
 
-I am an undergraduate student in Data Science at Ewha Womans University, with a double major in Computational Medicine and minors in Cyber Security and Computer Science. I am an undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/).
+Undergraduate in Data Science and Computational Medicine at Ewha Womans University, and undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/).
 
-My interests are in **machine learning for healthcare**, **statistical modeling**, and **deep learning**. Recent work includes [detecting cascading flight delays](/projects/flight-delay-cascade/) from 21M U.S. flights and [pole-level wildfire risk prediction](/projects/wildfire-pole-risk/) for the 2026 Weather Big Data Contest.
-
-[Email](mailto:{{ "minseon.son7@gmail.com" | encode_email }}) · [CV](/cv/) · [GitHub](https://github.com/Minseon-Son)
+I am interested in **machine learning for healthcare**, **statistical modeling**, and **deep learning**.
