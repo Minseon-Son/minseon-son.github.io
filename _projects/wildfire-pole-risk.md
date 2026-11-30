@@ -6,9 +6,9 @@ importance: 2
 img: assets/img/projects/wildfire-thumb.jpg
 ---
 
-Explainable wildfire risk prediction for every utility pole in Gangwon Province, Korea. Team of 4.
+Predicting which utility poles in Gangwon Province face high wildfire danger, with explainable features. Team of 4.
 
-**My role** — Led data collection and preprocessing: spatial joins of terrain, forest, land cover, trail, wildfire history, and weather data to each pole. Modeling was done by teammates.
+**My role** — Data collection and preprocessing: spatial joins of terrain, forest, land cover, trail, wildfire history, and weather data to each pole. Modeling was done by teammates.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-7 mt-3 mt-md-0">
@@ -19,19 +19,6 @@ Explainable wildfire risk prediction for every utility pole in Gangwon Province,
     Utility poles (blue) and historical wildfire locations (orange) in Gangwon Province.
 </div>
 
-**Data** — DEM terrain, forest type maps, land cover, hiking trails, wildfire history, and ASOS weather, spatially joined to each pole.
+**Approach** — LightGBM classifiers for FFDRI ≥ 80, annual (Model A) and daily weather-conditioned (Model B), interpreted with SHAP · time-based split (train 2017–2021, test 2023)
 
-**Models** — LightGBM classifiers predicting whether the Forest Fire Danger Rating Index (FFDRI) reaches 80 or higher. Feature contributions interpreted with SHAP.
-
-- Model A: annual risk per pole
-- Model B: daily, weather-conditioned risk
-- Time-based split: train 2017–2021, validation 2022, test 2023
-
-**Results (Test 2023)**
-
-| Model      | ROC-AUC | PR-AUC | Precision | Recall | F1    |
-| ---------- | ------- | ------ | --------- | ------ | ----- |
-| A (annual) | 0.669   | 0.894  | 0.858     | 0.927  | 0.891 |
-| B (daily)  | 0.962   | 0.652  | 0.332     | 0.854  | 0.479 |
-
-**Stack** — Python, GeoPandas, Rasterio, QGIS, DuckDB, LightGBM, SHAP, Streamlit
+**Data** — DEM, forest type maps, land cover, hiking trails, wildfire history, ASOS weather · Python, GeoPandas, Rasterio, QGIS
