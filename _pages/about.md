@@ -2,29 +2,33 @@
 layout: about
 title: about
 permalink: /
-subtitle: Data Science · Ewha Womans University
+subtitle: Data Science · Computational Medicine, <a href='https://www.ewha.ac.kr/ewhaen/index.do'>Ewha Womans University</a>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+profile:
+  align: right
+  image:
+  image_circular: false
+  more_info: >
+    <p>Department of Data Science</p>
+    <p>Ewha Womans University</p>
+    <p>Seoul, Korea</p>
+
+selected_papers: false
+social: true
 
 announcements:
-  enabled: false # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit: 5
 
 latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: true
+  scrollable: true
+  limit: 3
 ---
 
-Undergraduate in Data Science at Ewha Womans University, with a double major in Computational Medicine and minors in Cyber Security and Computer Science. Undergraduate researcher at the Health Data Science Lab.
+I am an undergraduate student in Data Science at Ewha Womans University, with a double major in Computational Medicine and minors in Cyber Security and Computer Science. I am an undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/).
 
-Interested in machine learning for healthcare, statistical modeling, and deep learning.
-
-**Projects**
-
-- [Detection of Cascading Flight Delays](/projects/flight-delay-cascade/) — Capstone Design, 2026
-- [Pole-level Wildfire Risk Prediction](/projects/wildfire-pole-risk/) — 2026 Weather Big Data Contest (KMA)
+My interests are in **machine learning for healthcare**, **statistical modeling**, and **deep learning**. Recent work includes [detecting cascading flight delays](/projects/flight-delay-cascade/) from 21M U.S. flights and [pole-level wildfire risk prediction](/projects/wildfire-pole-risk/) for the 2026 Weather Big Data Contest.
 
 [Email](mailto:{{ "minseon.son7@gmail.com" | encode_email }}) · [CV](/cv/) · [GitHub](https://github.com/Minseon-Son)

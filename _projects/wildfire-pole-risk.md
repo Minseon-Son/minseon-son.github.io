@@ -3,11 +3,21 @@ layout: page
 title: Pole-level Wildfire Risk Prediction
 description: 2026 Weather Big Data Contest (KMA) · Deep Learning term project
 importance: 2
+img: assets/img/projects/wildfire-thumb.jpg
 ---
 
 Explainable wildfire risk prediction for every utility pole in Gangwon Province, Korea. Team of 4.
 
 **My role** — Led data collection and preprocessing: spatial joins of terrain, forest, land cover, trail, wildfire history, and weather data to each pole. Modeling was done by teammates.
+
+<div class="row justify-content-sm-center">
+    <div class="col-sm-7 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/projects/wildfire-map.jpg" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Utility poles (blue) and historical wildfire locations (orange) in Gangwon Province.
+</div>
 
 **Data** — DEM terrain, forest type maps, land cover, hiking trails, wildfire history, and ASOS weather, spatially joined to each pole.
 
