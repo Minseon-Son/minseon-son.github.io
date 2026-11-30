@@ -9,8 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Department of Data Science</p>
-    <p>Ewha Womans University</p>
+    <p>Ewha Womans Univ.</p>
     <p>Seoul, Korea</p>
 
 selected_papers: false
