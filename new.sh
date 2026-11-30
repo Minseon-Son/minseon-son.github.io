@@ -17,6 +17,6 @@ case $type in
 esac
 [[ -e $file ]] && { echo "이미 있음: $file"; exit 1; }
 mkdir -p "$(dirname "$file")"
-sed "s/{{DATE}}/$(date '+%F %H:%M:%S')/" "templates/$type.md" > "$file"
+sed "s/__DATE__/$(date '+%F %H:%M:%S')/" "templates/$type.md" > "$file"
 echo "생성: $file"
 open -a "Visual Studio Code" "$file" 2>/dev/null || true
