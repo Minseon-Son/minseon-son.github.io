@@ -2,7 +2,7 @@
 layout: page
 title: Pole-level Wildfire Risk Prediction
 description: 2026 Weather Big Data Contest (KMA) · Deep Learning term project
-importance: 1
+importance: 2
 ---
 
 Explainable wildfire risk prediction for every utility pole in Gangwon Province, Korea. Team of 4.
