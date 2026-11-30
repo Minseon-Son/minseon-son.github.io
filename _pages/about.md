@@ -24,3 +24,5 @@ Interested in data engineering, cybersecurity, and computer science.
 **Projects**
 
 - [Pole-level wildfire risk prediction](/projects/wildfire-pole-risk/) — 2026 Weather Big Data Contest (KMA), disaster safety track
+
+[Email](mailto:{{ "minseon.son7@gmail.com" | encode_email }}) · [CV](/cv/) · [GitHub](https://github.com/Minseon-Son)
