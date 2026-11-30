@@ -7,6 +7,8 @@ importance: 1
 
 When an aircraft flies several legs a day, delay beyond the scheduled turnaround slack propagates to every remaining flight. This project asks, at the moment a delayed flight departs, how much downstream delay it will cause and which flights to prioritize for intervention. Team of 4.
 
+**My role** — Project manager. Designed the research questions and analysis plan, preprocessed the data, interpreted results, and authored the poster. Implementation was carried out with AI coding tools under my direction.
+
 **Research questions**
 
 1. When does delay propagate to the next flight, and how much is recovered on the ground?
