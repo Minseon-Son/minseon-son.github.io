@@ -18,11 +18,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Undergraduate in Data Science at Ewha Womans University, minoring in Cyber Security and Computer Science.
-Interested in data engineering, cybersecurity, and computer science.
+Undergraduate in Data Science at Ewha Womans University, with a double major in Computational Medicine and minors in Cyber Security and Computer Science. Undergraduate researcher at the Health Data Science Lab.
+
+Interested in machine learning for healthcare, statistical modeling, and deep learning.
 
 **Projects**
 
-- [Pole-level wildfire risk prediction](/projects/wildfire-pole-risk/) — 2026 Weather Big Data Contest (KMA), disaster safety track
+- [Detection of Cascading Flight Delays](/projects/flight-delay-cascade/) — Capstone Design, 2026
+- [Pole-level Wildfire Risk Prediction](/projects/wildfire-pole-risk/) — 2026 Weather Big Data Contest (KMA)
 
 [Email](mailto:{{ "minseon.son7@gmail.com" | encode_email }}) · [CV](/cv/) · [GitHub](https://github.com/Minseon-Son)
