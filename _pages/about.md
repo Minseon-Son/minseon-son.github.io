@@ -17,6 +17,7 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
 Undergraduate in Data Science at Ewha Womans University, minoring in Cyber Security and Computer Science.
 Interested in data engineering, cybersecurity, and computer science.
 

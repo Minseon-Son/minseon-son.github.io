@@ -17,9 +17,9 @@ Explainable wildfire risk prediction for every utility pole in Gangwon Province,
 
 **Results (Test 2023)**
 
-| Model | ROC-AUC | PR-AUC | Precision | Recall | F1 |
-| --- | --- | --- | --- | --- | --- |
-| A (annual) | 0.669 | 0.894 | 0.858 | 0.927 | 0.891 |
-| B (daily) | 0.962 | 0.652 | 0.332 | 0.854 | 0.479 |
+| Model      | ROC-AUC | PR-AUC | Precision | Recall | F1    |
+| ---------- | ------- | ------ | --------- | ------ | ----- |
+| A (annual) | 0.669   | 0.894  | 0.858     | 0.927  | 0.891 |
+| B (daily)  | 0.962   | 0.652  | 0.332     | 0.854  | 0.479 |
 
 **Stack** — Python, GeoPandas, Rasterio, QGIS, DuckDB, LightGBM, SHAP, Streamlit
