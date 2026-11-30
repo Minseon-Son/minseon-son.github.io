@@ -31,6 +31,6 @@ When an aircraft flies several legs a day, delay beyond the scheduled turnaround
 - Selecting 5% of delayed flights daily with departure-time information only, the ML ranking captures 34.8% of cascading delay, about 2.1× ranking by departure delay (16.9%).
 - Simulation ranks policies largely consistently with observed outcomes (Spearman 0.88), but effect sizes differ by policy, so observational evaluation remains necessary.
 
-**Stack** — Python (pandas, NumPy, DuckDB), LightGBM; fixed-effects OLS with clustered standard errors implemented in NumPy
+**Stack** — Python (pandas, NumPy, DuckDB), LightGBM
 
 2nd place (peer vote), poster session, DELTA Joint Data Science Conference 2026.
