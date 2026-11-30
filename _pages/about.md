@@ -9,6 +9,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
+    <p>Ewha Womans</p>
+    <p>University</p>
     <p>Seoul, Korea</p>
 
 selected_papers: false
