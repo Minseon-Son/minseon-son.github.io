@@ -28,7 +28,7 @@ latest_posts:
 
 Undergraduate in Data Science and Computational Medicine at Ewha Womans University, and undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/).
 
-I am interested in **machine learning for healthcare**, **statistical modeling**, and **deep learning**.
+I am interested in **machine learning and deep learning methods**, from model design to understanding how models behave, with applications in **medicine and biomedical engineering** and **quantitative finance**.
 
 At the lab, I am developing an ongoing health data study into a manuscript. Recently, I led a capstone project on [detecting cascading flight delays](/projects/flight-delay-cascade/) across 21M U.S. flights, and I am a teaching assistant for Statistical Graphics with Big Data.
 

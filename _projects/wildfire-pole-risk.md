@@ -8,6 +8,8 @@ img: assets/img/projects/wildfire-thumb.jpg
 
 Predicting which utility poles in Gangwon Province face high wildfire danger, with explainable features. Team of 4.
 
+Code: [github.com/Minseon-Son/kma-wildfire-pole-risk](https://github.com/Minseon-Son/kma-wildfire-pole-risk)
+
 **My role** — Data collection and preprocessing: spatial joins of terrain, forest, land cover, trail, wildfire history, and weather data to each pole. Modeling was done by teammates.
 
 <div class="row justify-content-sm-center">
