@@ -209,6 +209,9 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
+  - templates/
+  - new.sh
+  - publish.sh
 keep_files:
   - CNAME
   - .nojekyll
