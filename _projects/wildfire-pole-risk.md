@@ -7,6 +7,8 @@ importance: 2
 
 Explainable wildfire risk prediction for every utility pole in Gangwon Province, Korea. Team of 4.
 
+**My role** — Led data collection and preprocessing: spatial joins of terrain, forest, land cover, trail, wildfire history, and weather data to each pole. Modeling was done by teammates.
+
 **Data** — DEM terrain, forest type maps, land cover, hiking trails, wildfire history, and ASOS weather, spatially joined to each pole.
 
 **Models** — LightGBM classifiers predicting whether the Forest Fire Danger Rating Index (FFDRI) reaches 80 or higher. Feature contributions interpreted with SHAP.
