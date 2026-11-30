@@ -10,7 +10,8 @@ if [[ -z $type || -z $slug ]]; then
 fi
 case $type in
   post)    file="_posts/$(date +%F)-$slug.md"
-           sed -i '' 's/^nav: false/nav: true/' _pages/blog.md ;;
+           sed -i '' 's/^nav: false/nav: true/' _pages/blog.md
+           perl -0pi -e 's/latest_posts:\n  enabled: false/latest_posts:\n  enabled: true/' _pages/about.md ;;
   project) file="_projects/$slug.md" ;;
   *) echo "post 또는 project만 가능"; exit 1 ;;
 esac
