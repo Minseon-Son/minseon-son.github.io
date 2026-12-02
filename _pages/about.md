@@ -27,10 +27,10 @@ latest_posts:
   limit: 3
 ---
 
-Undergraduate in Data Science and Computational Medicine at Ewha Womans University, and undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/).
+Undergraduate in Data Science and Computational Medicine at Ewha Womans University.
 
 I am interested in **machine learning and deep learning methods**, from model design to understanding how models behave, with applications in **medicine and biomedical engineering** and **quantitative finance**.
 
-At the lab, I am developing an ongoing health data study into a manuscript. Recently, I led a capstone project on [detecting cascading flight delays](/projects/flight-delay-cascade/) across 21M U.S. flights, and I am a teaching assistant for Statistical Graphics with Big Data.
+As an undergraduate researcher at the [Health Data Science Lab](https://sites.google.com/view/ewhahds/) (UROP, Apr–Jul 2026), I studied permutation tests for high-dimensional sparse canonical correlation analysis, implementing CCA, permutation null distributions, and tail approximations of p-values in R. Recently, I led a capstone project on [detecting cascading flight delays](/projects/flight-delay-cascade/) across 21M U.S. flights, and I am a teaching assistant for Statistical Graphics with Big Data.
 
 Outside research, I serve as co-representative of the Data Science student council, where I organized DELTA, a joint data science conference with Korea University and Hanyang University.
