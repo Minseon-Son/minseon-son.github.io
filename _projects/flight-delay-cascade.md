@@ -8,7 +8,7 @@ img: assets/img/projects/flight-thumb.jpg
 
 Delay beyond an aircraft's turnaround slack spreads to the rest of its flights that day. At the moment a delayed flight departs, can we tell how much delay it will cause downstream, and which flights to prioritize? Team of 4.
 
-**My role** — Project manager: research questions, analysis plan, preprocessing, interpretation, and poster. Implementation was done with AI coding tools under my direction.
+**My role** — Project manager: designed the research questions and analysis plan, handled preprocessing, directed the implementation pipeline, interpreted the results, and authored the poster.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
