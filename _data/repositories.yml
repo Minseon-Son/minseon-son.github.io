@@ -1,8 +1,10 @@
-github_users:
-  - Minseon-Son
-
-repo_description_lines_max: 2
-
-github_repos:
-  - Minseon-Son/kma-wildfire-pole-risk
-  - Minseon-Son/study-notes
+# Repository cards are rendered locally (no external stats service).
+# Add a repo: copy a block below. lang is optional.
+repos:
+  - name: kma-wildfire-pole-risk
+    url: https://github.com/Minseon-Son/kma-wildfire-pole-risk
+    description: Explainable pole-level wildfire risk prediction (2026 KMA Weather Big Data Contest; Deep Learning term project).
+    lang: Python
+  - name: study-notes
+    url: https://github.com/Minseon-Son/study-notes
+    description: Course notes from my Data Science and Computer Science classes.
