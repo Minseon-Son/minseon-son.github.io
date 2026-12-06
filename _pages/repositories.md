@@ -17,4 +17,4 @@ nav_order: 3
   {% endfor %}
 </div>
 
-<p class="repo-more"><a href="https://github.com/Minseon-Son">More on GitHub →</a></p>
+<p class="repo-more"><a href="https://github.com/Minseon-Son">More on GitHub</a></p>

@@ -1,7 +1,7 @@
 #!/bin/zsh
 # 사용법
-#   ./new.sh post 영문-주소     → _posts/오늘날짜-영문-주소.md
-#   ./new.sh project 영문-주소  → _projects/영문-주소.md
+#   ./new.sh post 영문-주소     -> _posts/오늘날짜-영문-주소.md
+#   ./new.sh project 영문-주소  -> _projects/영문-주소.md
 set -e
 cd "$(dirname "$0")"
 type=$1; slug=$2
