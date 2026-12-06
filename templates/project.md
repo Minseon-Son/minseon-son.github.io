@@ -7,10 +7,10 @@ importance: 1
 
 한두 문장 소개.
 
-**Data** —
+**Data:**
 
-**Method** —
+**Method:**
 
-**Results** —
+**Results:**
 
-**Stack** —
+**Stack:**

@@ -8,7 +8,7 @@ img: assets/img/projects/flight-thumb.jpg
 
 Delay beyond an aircraft's turnaround slack spreads to the rest of its flights that day. At the moment a delayed flight departs, can we tell how much delay it will cause downstream, and which flights to prioritize? Team of 4.
 
-**My role** — Project manager: designed the research questions and analysis plan, handled preprocessing, directed the implementation pipeline, interpreted the results, and authored the poster.
+**My role:** Project manager. Designed the research questions and analysis plan, handled preprocessing, directed the implementation pipeline, interpreted the results, and authored the poster.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -28,6 +28,6 @@ Delay beyond an aircraft's turnaround slack spreads to the rest of its flights t
 - Selecting 5% of delayed flights daily, the ML ranking captures **34.8%** of cascading delay vs. 16.9% for ranking by departure delay.
 - Rule-based simulation ranks policies consistently with observed outcomes (Spearman 0.88), but misestimates effect sizes.
 
-**Data & methods** — 21.1M U.S. domestic flights (2023–2026) with weather, ATC, and aircraft data · fixed-effects spline regression · LightGBM · day-level bootstrap
+**Data & methods:** 21.1M U.S. domestic flights (2023–2026) with weather, ATC, and aircraft data · fixed-effects spline regression · LightGBM · day-level bootstrap
 
 2nd place (peer vote), DELTA Joint Data Science Conference 2026
