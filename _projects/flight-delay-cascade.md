@@ -33,4 +33,3 @@ Delay beyond an aircraft's turnaround slack spreads to the rest of its flights t
 **Awards**
 
 - 1st place (Gold Award), Data Science Capstone Design Competition, Ewha Womans University, 2026
-- 2nd place (peer vote), DELTA Joint Data Science Conference 2026
