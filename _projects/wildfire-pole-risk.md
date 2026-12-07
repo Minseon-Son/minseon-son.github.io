@@ -24,3 +24,5 @@ Code: [github.com/Minseon-Son/kma-wildfire-pole-risk](https://github.com/Minseon
 **Approach:** LightGBM classifiers for FFDRI ≥ 80, annual (Model A) and daily weather-conditioned (Model B), interpreted with SHAP · time-based split (train 2017–2021, test 2023)
 
 **Data:** DEM, forest type maps, land cover, hiking trails, wildfire history, ASOS weather · Python, GeoPandas, Rasterio, QGIS
+
+Presented as a poster at the DELTA Joint Data Science Conference, 2026.
