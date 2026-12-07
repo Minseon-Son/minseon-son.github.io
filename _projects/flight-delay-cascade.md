@@ -30,4 +30,7 @@ Delay beyond an aircraft's turnaround slack spreads to the rest of its flights t
 
 **Data & methods:** 21.1M U.S. domestic flights (2023–2026) with weather, ATC, and aircraft data · fixed-effects spline regression · LightGBM · day-level bootstrap
 
-2nd place (peer vote), DELTA Joint Data Science Conference 2026
+**Awards**
+
+- 1st place (Gold Award), Data Science Capstone Design Competition, Ewha Womans University, 2026
+- 2nd place (peer vote), DELTA Joint Data Science Conference 2026
